@@ -1,4 +1,5 @@
 ![Shahar Shabeen, Aspiring Data Analyst](banner.gif)
+
 # Shahar Shabeen
  
 ### Aspiring Data Analyst | Excel · SQL · Tableau · Power BI
