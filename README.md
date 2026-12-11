@@ -27,7 +27,7 @@ I am a data analyst student developing practical skills in data querying, analys
  
 ## Projects
  
-Portfolio projects are in progress and will be published here.
+Explore my work on my [GitHub repositories page](https://github.com/ShaharShabeen?tab=repositories).
  
 <!-- When you have a project, replace the line above with this table:
  
